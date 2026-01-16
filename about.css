@@ -1,0 +1,63 @@
+#body-about{ 
+    font-family: 'Times New Roman', Times, serif; 
+    background-color:rgb(236, 178, 253); 
+    margin: 0;
+    padding: 0; 
+    direction: rtl; 
+} 
+.contact-container{ 
+    background-color: white; 
+    max-width: 600px; 
+    margin: 50px auto; 
+    padding: 30px; 
+    border:2px solid black; 
+    border-radius: 12px; 
+    box-shadow: 5px 0 25px   rgb(240, 7, 248);   
+} 
+.contact-container h2{ 
+    text-align: center; 
+    color: black; 
+} 
+label{ 
+    display: block; 
+    margin-top: 15px; 
+    font-weight: bold; 
+} 
+.txt-name , .txt-email , .txt-area{ 
+    width: 100%; 
+    padding: 10px; 
+    margin: 5px; 
+    border: 1px solid #ccc; 
+    border-radius: 6px; 
+    box-sizing: border-box; 
+} 
+.checbox-group , .radio-group{ 
+    margin-top: 10px; 
+} 
+.checbox-group label , .radio-group label{ 
+    font-weight: normal; 
+    display: inline-block; 
+    margin-left: 10px; 
+} 
+.btn-send{ 
+    margin-top: 20px; 
+    padding: 10px 20px; 
+    background-color: rgb(236, 178, 253); 
+    border: none; 
+    border-radius: 6px; 
+    font-size: 18px; 
+    cursor: pointer; 
+} 
+.btn-send:hover{ 
+    background-color:rgb(240, 7, 248) ; 
+    border: 2px solid black; 
+} 
+.Home{ 
+    position: fixed; 
+    top: 20px; 
+    left: 20px; 
+    font-size: 24px; 
+    text-decoration: none; 
+    padding: 10px; 
+    box-shadow: 0 0 8px rgb(240, 7, 248) ; 
+}
